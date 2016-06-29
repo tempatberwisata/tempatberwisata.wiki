@@ -1,0 +1,1 @@
+All Right Reserved By ; [Tempat Wisata](http://tempatberwisata.com/)
